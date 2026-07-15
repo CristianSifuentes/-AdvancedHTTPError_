@@ -1,0 +1,23 @@
+{
+  "name": "resilience-control-center",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Advanced HTTP Error Handling & Resilience Lab in React — an educational dashboard demonstrating error taxonomy, typed error hierarchies, retries with backoff + jitter, circuit breakers, error boundaries, and graceful degradation.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.0"
+  }
+}
